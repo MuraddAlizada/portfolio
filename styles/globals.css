@@ -40,31 +40,31 @@
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   
-  /* Primary Accent - Vibrant Teal/Cyan */
-  --color-mainColor3: #06B6D4;       /* Cyan 500 - Primary accent */
-  --color-primary-1: #0E7490;        /* Cyan 700 - Darker accent */
-  --color-primary-2: #22D3EE;        /* Cyan 400 - Lighter accent */
+  /* Primary Accent - Sky Blue */
+  --color-mainColor3: #38bdf8;       /* Sky blue - Primary accent */
+  --color-primary-1: #0ea5e9;        /* Sky blue darker - Accent hover */
+  --color-primary-2: #38bdf8;        /* Sky blue - Lighter accent */
   
-  /* Secondary Accent - Complementary Purple */
-  --color-purple500: #8B5CF6;        /* Violet 500 - Secondary accent */
-  --color-purple700: #6D28D9;        /* Violet 700 - Darker purple */
-  --color-purple-400: #A78BFA;       /* Violet 400 - Lighter purple */
+  /* Secondary Accent - Sky Blue */
+  --color-purple500: #38bdf8;        /* Sky blue - Secondary accent */
+  --color-purple700: #0ea5e9;        /* Sky blue darker - Darker accent */
+  --color-purple-400: #38bdf8;       /* Sky blue - Lighter accent */
   
   /* Text Colors */
-  --color-mainColor2: #FFFFFF;       /* Pure white for headings */
-  --color-subTitleGray: #CBD5E0;     /* Light gray for subtitles */
-  --color-alertColor2: #94A3B8;      /* Medium gray for secondary text */
-  --color-text-primary: #F1F5F9;     /* Primary text */
-  --color-text-secondary: #94A3B8;   /* Secondary text */
-  --color-text-muted: #64748B;       /* Muted text */
+  --color-mainColor2: #e5e7eb;       /* Text main - Light gray */
+  --color-subTitleGray: #94a3b8;     /* Text muted - Muted gray */
+  --color-alertColor2: #94a3b8;      /* Medium gray for secondary text */
+  --color-text-primary: #e5e7eb;     /* Primary text */
+  --color-text-secondary: #94a3b8;   /* Secondary text */
+  --color-text-muted: #94a3b8;       /* Muted text */
   
   /* Background Colors */
-  --color-bg: #0F172A;               /* Base dark background - Slate 900 */
-  --color-bg-secondary: #1E293B;     /* Secondary dark - Slate 800 */
-  --color-bg-tertiary: #334155;      /* Tertiary dark - Slate 700 */
-  --color-inputBg: #1E293B;          /* Input field bg */
-  --color-light-gray-3: #1E293B;     /* Light gray background */
-  --color-gray-2: #94A3B8;           /* Gray for secondary elements */
+  --color-bg: #0f172a;               /* Base dark background - Dark navy */
+  --color-bg-secondary: #111827;     /* Card bg - Dark gray */
+  --color-bg-tertiary: #020617;      /* Alternative card bg - Darker */
+  --color-inputBg: #111827;          /* Input field bg */
+  --color-light-gray-3: #111827;     /* Light gray background */
+  --color-gray-2: #94a3b8;           /* Gray for secondary elements */
   
   /* Interactive Elements */
   --color-border: #334155;           /* Border color */
@@ -75,28 +75,28 @@
   --color-avocado-200: #CCFBF1;
   --color-avocado-300: #99F6E4;
   --color-avocado-400: #5EEAD4;
-  --color-avocado: #06B6D4;
-  --color-avocado-600: #0891B2;
+  --color-avocado: #38bdf8;
+  --color-avocado-600: #0ea5e9;
 
   /* Easing */
   --ease-fluid: cubic-bezier(0.3, 0, 0, 1);
   --ease-snappy: cubic-bezier(0.2, 0, 0, 1);
 
-  /* Gradient - Cohesive Cyan to Purple */
+  /* Gradient - Sky Blue to Dark */
   --bg-custom-gradient: linear-gradient(to right,
-    #06B6D4 0%,
-    #8B5CF6 50%,
-    #0F172A 100%);
+    #38bdf8 0%,
+    #0ea5e9 50%,
+    #0f172a 100%);
 
   /* Spacing */
   --spacing-60: 60px;
 }
 
 :root {
-  --background: #0F172A;     /* Dark base - Slate 900 */
-  --foreground: #F1F5F9;     /* Light text - Slate 100 */
-  --textColor: #E2E8F0;      /* Text tone - Slate 200 */
-  --bg: #0F172A;
+  --background: #0f172a;     /* Dark base - Dark navy */
+  --foreground: #e5e7eb;     /* Light text - Text main */
+  --textColor: #e5e7eb;      /* Text tone - Text main */
+  --bg: #0f172a;
 }
 
 @media (prefers-color-scheme: light) {

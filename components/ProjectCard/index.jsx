@@ -7,7 +7,7 @@ function ProjectCard({ cardData }) {
 
   return (
     <div
-    onClick={() => url && window.open(url, "_blank", "noopener,noreferrer")}
+      onClick={() => url && window.open(url, "_blank", "noopener,noreferrer")}
       className="group flex flex-col rounded-lg overflow-hidden font-clash cursor-pointer"
     >
       <div className={style.projectCard}>

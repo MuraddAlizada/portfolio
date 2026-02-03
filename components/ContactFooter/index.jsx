@@ -91,7 +91,34 @@ function ContactFooter() {
                 errors.fullName
                   ? "border-red-500"
                   : "border-gray-200 dark:bg-bgHoverCategory"
-              } focus:ring-gray-500 focus:border-gray-500 hover:bg-darkFormHover hover:border-zinc-700`}
+              } hover:bg-darkFormHover`}
+              style={{
+                ...(errors.fullName ? {} : {
+                  '--tw-ring-color': 'var(--color-purple500)',
+                }),
+              }}
+              onFocus={(e) => {
+                if (!errors.fullName) {
+                  e.target.style.borderColor = 'var(--color-purple500)';
+                  e.target.style.boxShadow = '0 0 0 3px rgba(56, 189, 248, 0.1)';
+                }
+              }}
+              onBlur={(e) => {
+                if (!errors.fullName) {
+                  e.target.style.borderColor = '';
+                  e.target.style.boxShadow = '';
+                }
+              }}
+              onMouseEnter={(e) => {
+                if (!errors.fullName && document.activeElement !== e.target) {
+                  e.target.style.borderColor = 'var(--color-purple500)';
+                }
+              }}
+              onMouseLeave={(e) => {
+                if (!errors.fullName && document.activeElement !== e.target) {
+                  e.target.style.borderColor = '';
+                }
+              }}
             />
             {errors.fullName && (
               <p className="text-red-500 text-sm mt-1">{errors.fullName}</p>
@@ -117,7 +144,29 @@ function ContactFooter() {
               errors.email
                 ? "border-red-500"
                 : "border-gray-200 dark:bg-bgHoverCategory"
-            } focus:ring-gray-500 focus:border-gray-500 hover:bg-darkFormHover hover:border-zinc-700`}
+            } hover:bg-darkFormHover`}
+            onFocus={(e) => {
+              if (!errors.email) {
+                e.target.style.borderColor = 'var(--color-purple500)';
+                e.target.style.boxShadow = '0 0 0 3px rgba(56, 189, 248, 0.1)';
+              }
+            }}
+            onBlur={(e) => {
+              if (!errors.email) {
+                e.target.style.borderColor = '';
+                e.target.style.boxShadow = '';
+              }
+            }}
+            onMouseEnter={(e) => {
+              if (!errors.email && document.activeElement !== e.target) {
+                e.target.style.borderColor = 'var(--color-purple500)';
+              }
+            }}
+            onMouseLeave={(e) => {
+              if (!errors.email && document.activeElement !== e.target) {
+                e.target.style.borderColor = '';
+              }
+            }}
           />
           {errors.email && (
             <p className="text-red-500 text-sm mt-1">{errors.email}</p>
@@ -142,7 +191,29 @@ function ContactFooter() {
               errors.message
                 ? "border-red-500"
                 : "border-gray-200 dark:bg-bgHoverCategory"
-            } focus:ring-gray-500 focus:border-gray-500 hover:bg-darkFormHover hover:border-zinc-700`}
+            } hover:bg-darkFormHover`}
+            onFocus={(e) => {
+              if (!errors.message) {
+                e.target.style.borderColor = 'var(--color-purple500)';
+                e.target.style.boxShadow = '0 0 0 3px rgba(56, 189, 248, 0.1)';
+              }
+            }}
+            onBlur={(e) => {
+              if (!errors.message) {
+                e.target.style.borderColor = '';
+                e.target.style.boxShadow = '';
+              }
+            }}
+            onMouseEnter={(e) => {
+              if (!errors.message && document.activeElement !== e.target) {
+                e.target.style.borderColor = 'var(--color-purple500)';
+              }
+            }}
+            onMouseLeave={(e) => {
+              if (!errors.message && document.activeElement !== e.target) {
+                e.target.style.borderColor = '';
+              }
+            }}
           />
           {errors.message && (
             <p className="text-red-500 text-sm mt-1">{errors.message}</p>
@@ -154,9 +225,22 @@ function ContactFooter() {
           <button
             type="submit"
             disabled={loading}
-            className={`w-full font-clash font-semibold text-center bg-bg-secondary border border-zinc-600 text-subTitleGray px-4 py-3 hover:bg-bg-tertiary transition duration-300 rounded-xl flex items-center justify-center gap-2 text-xl leading-6 group ${
+            className={`w-full font-clash font-semibold text-center bg-bg-secondary border border-zinc-600 text-subTitleGray px-4 py-3 transition duration-300 rounded-xl flex items-center justify-center gap-2 text-xl leading-6 group ${
               loading ? "cursor-not-allowed opacity-50" : ""
             }`}
+            style={{
+              '--hover-bg': 'var(--color-purple500)',
+            }}
+            onMouseEnter={(e) => {
+              if (!loading) {
+                e.currentTarget.style.backgroundColor = 'var(--color-purple500)';
+              }
+            }}
+            onMouseLeave={(e) => {
+              if (!loading) {
+                e.currentTarget.style.backgroundColor = '';
+              }
+            }}
           >
             {loading ? (
               <>Loading...</>
@@ -173,7 +257,7 @@ function ContactFooter() {
                 >
                   <path
                     d="M16.0037 10.3842L7.39712 18.9908L5.98291 17.5766L14.5895 8.96997H7.00373V6.96997H18.0037V17.97H16.0037V10.3842Z"
-                    className="fill-zinc-500"
+                    style={{ fill: 'var(--color-purple500)' }}
                   />
                 </svg>
               </>

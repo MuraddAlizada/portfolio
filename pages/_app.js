@@ -9,7 +9,7 @@ export default function App({ Component, pageProps }) {
     AOS.init({
       duration: 1500,
       once: false,
-      disable: 'mobile' 
+      disable: 'mobile'
     });
     AOS.refresh();
 
@@ -31,8 +31,8 @@ export default function App({ Component, pageProps }) {
     };
   }, [router]);
   return (
-      
-      <Component {...pageProps} />
+
+    <Component {...pageProps} />
 
   );
 }

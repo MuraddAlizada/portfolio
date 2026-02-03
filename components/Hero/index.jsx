@@ -1,6 +1,5 @@
 import Image from "next/image";
 import React from "react";
-import Container from "../Container";
 import Slider from "../Slider";
 import { FaGithub } from "react-icons/fa";
 import style from "./style.module.css";
@@ -9,7 +8,7 @@ import Typewriter from "../Typewriter";
 function Hero({ id }) {
   return (
     <div id={id} className="bg-no-repeat bg-cover mt-28 bg-bottom">
-      <Container>
+      <div className="max-w-[1200px] mx-auto px-4">
         <div className="flex flex-col gap-3 md:flex-row justify-between w-full">
           <div>
             <Image
@@ -24,10 +23,10 @@ function Hero({ id }) {
           </div>
           <div className="text-white flex flex-col gap-3 md:gap-8 pt-5 md:pt-32 font-clash">
             <h1 className="font-bold text-4xl md:text-6xl">
-              Hi, It's Murad Alizada
+              Murad Alizada
             </h1>
             <Typewriter
-              text="I'm a Frontend Developer"
+              text="Frontend Developer"
               speed={150}
               pause={2000}
             />
@@ -40,7 +39,7 @@ function Hero({ id }) {
                   rel="noopener noreferrer"
                   className={`${style.cvBtn} w-full mt-8 py-3 px-6 text-white bg-mainColor3 text-lg rounded-full uppercase`}
                 >
-                  Download CV
+                  My Resume
                 </a>
               </button>
               <a
@@ -54,7 +53,7 @@ function Hero({ id }) {
             </div>
           </div>
         </div>
-      </Container>
+      </div>
       <Slider />
     </div>
   );

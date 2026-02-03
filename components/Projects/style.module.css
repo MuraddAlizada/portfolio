@@ -4,7 +4,7 @@
     height: 100%;
     /* Add your background pattern here */
     background-color: var(--color-bg);
-    background-image: radial-gradient(rgba(6, 182, 212, 0.08) 2px, transparent 0);
+    background-image: radial-gradient(rgba(56, 189, 248, 0.08) 2px, transparent 0);
     background-size: 30px 30px;
     background-position: -5px -5px
   }

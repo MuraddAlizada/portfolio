@@ -4,7 +4,7 @@ export default function Document() {
   return (
     <Html lang="en">
       <Head>
-        <link rel="icon" href="/images/logo/logo.png" />
+        <link rel="icon" href="/images/logo/mdlogo-wobg.png" />
       </Head>
       <body className="antialiased">
         <Main />

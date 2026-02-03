@@ -12,7 +12,7 @@ function Slider({
   const autoScrollLeft = { playOnInit: true, interval: 6000, speed: -1 };
 
   return (
-    <div className="bg-mainGray py-3 md:py-custom-space dark:bg-bgDarkGray ">
+    <div className="bg-bg-secondary py-3 md:py-custom-space">
       <EmblaCarousel
         slides={slides}
         options={OPTIONS}

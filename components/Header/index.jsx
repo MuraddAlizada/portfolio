@@ -1,4 +1,5 @@
 import React, { useState, useRef, useEffect } from "react";
+import Image from "next/image";
 import Container from "../Container";
 import { FaAngleDown, FaAngleUp } from "react-icons/fa";
 import { IoCloseOutline } from "react-icons/io5";
@@ -11,9 +12,9 @@ function Header() {
   // Define nav items with plain text labels
   const navItems = [
     { label: "About", target: "hero" },
-    { label: "Skills", target: "skills" },
     { label: "Projects", target: "projects" },
     { label: "Experience", target: "education" },
+    { label: "Skills", target: "skills" },
   ];
 
   const scrollToSection = (sectionId) => {
@@ -49,14 +50,29 @@ function Header() {
     <header className="fixed top-0 left-0 w-full z-[99999999] bg-bg pb-5">
       <Container>
         <div className="flex items-center justify-between font-clash pt-5">
-          {/* Site Title - always visible */}
+          {/* Site Logo - always visible */}
           <div
-            className="cursor-pointer"
+            className="cursor-pointer group relative"
             onClick={() => scrollToSection("hero")}
           >
-            <h1 className="text-mainColor2 text-4xl menu:text-5xl">
-              .alizada
-            </h1>
+            <Image
+              src="/images/logo/mdlogo-wobg.png"
+              alt="Murad Alizada Logo"
+              width={150}
+              height={100}
+              className="h-10 md:h-12 w-auto object-contain transition-all duration-300 group-hover:scale-110 group-hover:-translate-y-1 group-active:scale-95 relative z-10"
+              style={{
+                filter: 'drop-shadow(0 0 0 rgba(56, 189, 248, 0))',
+                transition: 'all 0.3s ease, filter 0.3s ease',
+              }}
+              onMouseEnter={(e) => {
+                e.currentTarget.style.filter = 'drop-shadow(0 0 15px rgba(56, 189, 248, 0.8)) drop-shadow(0 0 30px rgba(56, 189, 248, 0.4))';
+              }}
+              onMouseLeave={(e) => {
+                e.currentTarget.style.filter = 'drop-shadow(0 0 0 rgba(56, 189, 248, 0))';
+              }}
+              priority
+            />
           </div>
 
           {/* Desktop Navigation: visible on screens 1045px and up */}
@@ -69,7 +85,7 @@ function Header() {
                   onClick={() => scrollToSection(item.target)}
                 >
                   {item.label}
-                  <span className="absolute left-0 -bottom-1 h-0.5 bg-white transition-all duration-300 group-hover:w-full w-0"></span>
+                  <span className="absolute left-0 -bottom-1 h-0.5 transition-all duration-300 group-hover:w-full w-0" style={{ backgroundColor: 'var(--color-purple500)' }}></span>
                 </li>
               ))}
             </ul>
@@ -103,10 +119,31 @@ function Header() {
       {mobileMenuOpen && (
         <div className="fixed inset-0 z-50 flex flex-col bg-bg font-clash">
           <div className="flex items-center justify-between p-5">
-            <div>
-              <h1 className="text-mainColor2 text-4xl menu:text-5xl">
-                .alizada
-              </h1>
+            <div
+              className="cursor-pointer group relative"
+              onClick={() => {
+                setMobileMenuOpen(false);
+                scrollToSection("hero");
+              }}
+            >
+              <Image
+                src="/images/logo/mdlogo-wobg.png"
+                alt="Murad Alizada Logo"
+                width={150}
+                height={100}
+                className="h-10 w-auto object-contain transition-all duration-300 group-hover:scale-110 group-hover:-translate-y-1 group-active:scale-95 relative z-10"
+                style={{
+                  filter: 'drop-shadow(0 0 0 rgba(56, 189, 248, 0))',
+                  transition: 'all 0.3s ease, filter 0.3s ease',
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.filter = 'drop-shadow(0 0 15px rgba(56, 189, 248, 0.8)) drop-shadow(0 0 30px rgba(56, 189, 248, 0.4))';
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.filter = 'drop-shadow(0 0 0 rgba(56, 189, 248, 0))';
+                }}
+                priority
+              />
             </div>
             <button onClick={() => setMobileMenuOpen(false)}>
               <IoCloseOutline className="text-mainColor2 text-3xl" />

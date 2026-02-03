@@ -24,8 +24,8 @@ export default function Home() {
         <Header />
         <Hero id="hero" />
         <Projects id="projects" />
-        <Skills id="skills" />
         <ResumeSection id="education" />
+        <Skills id="skills" />
         <Contact id="contact" />
       </main>
     </>

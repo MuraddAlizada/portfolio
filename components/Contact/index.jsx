@@ -11,7 +11,7 @@ import { IoMdMail } from "react-icons/io";
 function Contact({ id }) {
   return (
     <Container>
-      <div  id={id}  className="w-full flex flex-col md:flex-row justify-between pt-60">
+      <div id={id} className="w-full flex flex-col md:flex-row justify-between pt-60">
         <div className="w-full">
           <h6 className="font-clash font-bold text-6xl md:text-8xl text-bg mb-20 [-webkit-text-stroke:1px_#F1F5F9]">
             Feel Free to Contact Me
@@ -27,14 +27,14 @@ function Contact({ id }) {
                 <p className="font-semibold text-subTitleGray text-2xl md:text-3xl">
                   E-mail
                 </p>
-                <a 
+                <a
                   href="mailto:alizademurad@hotmail.com?subject=New%20Project&body=Hi%Murad%20Alizada,"
                   className="relative group inline-block"
                 >
                   <p className="text-purple500 text-lg md:text-2xl">
-                   alizademurad@hotmail.com
+                    alizademurad@hotmail.com
                   </p>
-                  <span className="absolute left-0 -bottom-1 block h-[2px] w-0 bg-purple500 transition-all duration-300 group-hover:w-full"></span>
+                  <span className="absolute left-0 -bottom-1 block h-[2px] w-0 transition-all duration-300 group-hover:w-full" style={{ backgroundColor: 'var(--color-purple500)' }}></span>
                 </a>
               </div>
             </div>
@@ -52,7 +52,7 @@ function Contact({ id }) {
                   <p className="text-purple500 text-lg md:text-2xl">
                     +994 51 584 34 43
                   </p>
-                  <span className="absolute left-0 -bottom-1 block h-[2px] w-0 bg-purple500 transition-all duration-300 group-hover:w-full"></span>
+                  <span className="absolute left-0 -bottom-1 block h-[2px] w-0 transition-all duration-300 group-hover:w-full" style={{ backgroundColor: 'var(--color-purple500)' }}></span>
                 </div>
               </div>
             </div>
@@ -66,7 +66,7 @@ function Contact({ id }) {
                 <p className="font-semibold text-subTitleGray text-2xl md:text-3xl">
                   Linkedin
                 </p>
-                <a 
+                <a
                   href="https://www.linkedin.com/in/muradalizade"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -75,7 +75,7 @@ function Contact({ id }) {
                   <p className="text-purple500 text-lg md:text-2xl">
                     in/muradalizade
                   </p>
-                  <span className="absolute left-0 -bottom-1 block h-[2px] w-0 bg-purple500 transition-all duration-300 group-hover:w-full"></span>
+                  <span className="absolute left-0 -bottom-1 block h-[2px] w-0 transition-all duration-300 group-hover:w-full" style={{ backgroundColor: 'var(--color-purple500)' }}></span>
                 </a>
               </div>
             </div>

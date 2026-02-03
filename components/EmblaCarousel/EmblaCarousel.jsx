@@ -17,20 +17,27 @@ const EmblaCarousel = ({ slides, options, autoScrollOptions }) => {
     <div className={styles.embla}>
       <div className={styles.embla__viewport} ref={emblaRef}>
         <div
-          className={`${styles.embla__container} ${
-            shouldCenter ? styles.embla__containerCenter : ""
-          }`}
+          className={`${styles.embla__container} ${shouldCenter ? styles.embla__containerCenter : ""
+            }`}
         >
           {slides.map((slide, index) => (
             <div className={styles.embla__slide} key={index}>
               <div className={`${styles.box} ${isAboutPage ? styles.boxWhite : ""}`}>
                 {/* "Frontend" with solid color */}
-                <span className="text-mainColor3 font-bold text-[60px] font-clash">
-                  Frontend
+                <span className="text-mainColor3 font-bold text-[60px] ml-1 font-clash">
+                  React
                 </span>
                 {/* "Developer" with outlined text effect */}
                 <span className="text-transparent font-clash font-bold text-[60px] ml-1 [-webkit-text-stroke:1px_#F1F5F9]">
-                  Developer
+                  JavaScript
+                </span>
+                {/* "Frontend" with solid color */}
+                <span className="text-mainColor3 font-bold text-[60px] ml-1 font-clash">
+                  Next.js
+                </span>
+                {/* "Developer" with outlined text effect */}
+                <span className="text-transparent font-clash font-bold text-[60px] ml-1 [-webkit-text-stroke:1px_#F1F5F9]">
+                  TypeScript
                 </span>
               </div>
             </div>
