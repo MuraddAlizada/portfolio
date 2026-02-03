@@ -87,11 +87,10 @@ function ContactFooter() {
               placeholder="Your Name"
               value={fullName}
               onChange={(e) => setFullName(e.target.value)}
-              className={`w-full p-3 bg-inputBg border border-zinc-600 text-white rounded-xl shadow-sm transition duration-300 ${
-                errors.fullName
+              className={`w-full p-3 bg-inputBg border border-zinc-600 text-white rounded-xl shadow-sm transition duration-300 ${errors.fullName
                   ? "border-red-500"
                   : "border-gray-200 dark:bg-bgHoverCategory"
-              } hover:bg-darkFormHover`}
+                } hover:bg-darkFormHover`}
               style={{
                 ...(errors.fullName ? {} : {
                   '--tw-ring-color': 'var(--color-purple500)',
@@ -140,11 +139,10 @@ function ContactFooter() {
             placeholder="your.email@example.com"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            className={`w-full p-3 bg-inputBg border border-zinc-600 text-white rounded-xl shadow-sm transition duration-300 ${
-              errors.email
+            className={`w-full p-3 bg-inputBg border border-zinc-600 text-white rounded-xl shadow-sm transition duration-300 ${errors.email
                 ? "border-red-500"
                 : "border-gray-200 dark:bg-bgHoverCategory"
-            } hover:bg-darkFormHover`}
+              } hover:bg-darkFormHover`}
             onFocus={(e) => {
               if (!errors.email) {
                 e.target.style.borderColor = 'var(--color-purple500)';
@@ -187,11 +185,10 @@ function ContactFooter() {
             placeholder="Tell me about your project"
             value={message}
             onChange={(e) => setMessage(e.target.value)}
-            className={`w-full p-3 border border-zinc-600 bg-inputBg text-white rounded-xl shadow-sm transition duration-300 ${
-              errors.message
+            className={`w-full p-3 border border-zinc-600 bg-inputBg text-white rounded-xl shadow-sm transition duration-300 ${errors.message
                 ? "border-red-500"
                 : "border-gray-200 dark:bg-bgHoverCategory"
-            } hover:bg-darkFormHover`}
+              } hover:bg-darkFormHover`}
             onFocus={(e) => {
               if (!errors.message) {
                 e.target.style.borderColor = 'var(--color-purple500)';
@@ -225,9 +222,8 @@ function ContactFooter() {
           <button
             type="submit"
             disabled={loading}
-            className={`w-full font-clash font-semibold text-center bg-bg-secondary border border-zinc-600 text-subTitleGray px-4 py-3 transition duration-300 rounded-xl flex items-center justify-center gap-2 text-xl leading-6 group ${
-              loading ? "cursor-not-allowed opacity-50" : ""
-            }`}
+            className={`w-full font-clash font-semibold text-center bg-bg-secondary border border-zinc-600 text-subTitleGray px-4 py-3 transition duration-300 rounded-xl flex items-center justify-center gap-2 text-xl leading-6 group ${loading ? "cursor-not-allowed opacity-50" : ""
+              }`}
             style={{
               '--hover-bg': 'var(--color-purple500)',
             }}
