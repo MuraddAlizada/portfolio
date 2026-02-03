@@ -9,7 +9,7 @@
 .projectImage {
   width: 100% !important;
   height: 150% !important;
-  transition: transform 5s linear;
+  transition: transform 1s ease-out;
   filter: brightness(78%);
   object-fit: cover;
   object-position: top;
