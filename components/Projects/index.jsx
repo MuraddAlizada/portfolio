@@ -37,17 +37,17 @@ const mockData = [
     buttonText: "Website Link",
     url: "https://bluecity.az/",
   },
-  // 4. feridin evi (Feridinevi)
-  {
-    id: 3,
-    imageHover: "/images/mockups/screencapture-feridinevi-az-az-2026-02-03-23_24_57.png",
-    image: "/images/mockups/screencapture-feridinevi-az-az-2026-02-03-23_24_57.png",
-    alt: "Feridinevi Project",
-    title: "Feridinevi",
-    description: "A personal finance app to manage your money smartly.",
-    buttonText: "Website Link",
-    url: "https://feridinevi.az/",
-  },
+  // 4. feridin evi (Feridinevi) - COMMENTED OUT
+  // {
+  //   id: 3,
+  //   imageHover: "/images/mockups/screencapture-feridinevi-az-az-2026-02-03-23_24_57.png",
+  //   image: "/images/mockups/screencapture-feridinevi-az-az-2026-02-03-23_24_57.png",
+  //   alt: "Feridinevi Project",
+  //   title: "Feridinevi",
+  //   description: "A personal finance app to manage your money smartly.",
+  //   buttonText: "Website Link",
+  //   url: "https://feridinevi.az/",
+  // },
   // 5. caspian energy club
   {
     id: 15,
@@ -59,17 +59,17 @@ const mockData = [
     buttonText: "Website Link",
     url: "https://caspianenergy.club/",
   },
-  // 6. agriman consulting
-  {
-    id: 5,
-    imageHover: "/images/mockups/screencapture-agrimanconsulting-2026-02-03-23_26_29.png",
-    image: "/images/mockups/screencapture-agrimanconsulting-2026-02-03-23_26_29.png",
-    alt: "Agriman Consulting Project",
-    title: "Agriman",
-    description: "A personal finance app to manage your money smartly.",
-    buttonText: "Website Link",
-    url: "https://agrimanconsulting.com/",
-  },
+  // 6. agriman consulting - COMMENTED OUT
+  // {
+  //   id: 5,
+  //   imageHover: "/images/mockups/screencapture-agrimanconsulting-2026-02-03-23_26_29.png",
+  //   image: "/images/mockups/screencapture-agrimanconsulting-2026-02-03-23_26_29.png",
+  //   alt: "Agriman Consulting Project",
+  //   title: "Agriman",
+  //   description: "A personal finance app to manage your money smartly.",
+  //   buttonText: "Website Link",
+  //   url: "https://agrimanconsulting.com/",
+  // },
   // 7. nas bokt (NAS Project)
   {
     id: 10,
@@ -92,17 +92,17 @@ const mockData = [
     buttonText: "Website Link",
     url: "https://azdizayn.az/",
   },
-  // 9. sirentrading
-  {
-    id: 16,
-    imageHover: "/images/mockups/screencapture-siren-trading-az-2026-02-03-23_25_24.png",
-    image: "/images/mockups/screencapture-siren-trading-az-2026-02-03-23_25_24.png",
-    alt: "Siren Trading Project",
-    title: "Siren Trading",
-    description: "A personal finance app to manage your money smartly.",
-    buttonText: "Website Link",
-    url: "https://siren-trading.az/",
-  },
+  // 9. sirentrading - COMMENTED OUT
+  // {
+  //   id: 16,
+  //   imageHover: "/images/mockups/screencapture-siren-trading-az-2026-02-03-23_25_24.png",
+  //   image: "/images/mockups/screencapture-siren-trading-az-2026-02-03-23_25_24.png",
+  //   alt: "Siren Trading Project",
+  //   title: "Siren Trading",
+  //   description: "A personal finance app to manage your money smartly.",
+  //   buttonText: "Website Link",
+  //   url: "https://siren-trading.az/",
+  // },
   // 10. bravo travel
   {
     id: 1,
@@ -114,17 +114,17 @@ const mockData = [
     buttonText: "Website Link",
     url: "https://www.bravotravel.az/",
   },
-  // 11. qaradag logistcs (QLC)
-  {
-    id: 11,
-    imageHover: "/images/mockups/screencapture-qlc-az-2026-02-03-23_28_51.png",
-    image: "/images/mockups/screencapture-qlc-az-2026-02-03-23_28_51.png",
-    alt: "QLC Project",
-    title: "QLC",
-    description: "A personal finance app to manage your money smartly.",
-    buttonText: "Website Link",
-    url: "https://qlc.az/",
-  },
+  // 11. qaradag logistcs (QLC) - COMMENTED OUT
+  // {
+  //   id: 11,
+  //   imageHover: "/images/mockups/screencapture-qlc-az-2026-02-03-23_28_51.png",
+  //   image: "/images/mockups/screencapture-qlc-az-2026-02-03-23_28_51.png",
+  //   alt: "QLC Project",
+  //   title: "QLC",
+  //   description: "A personal finance app to manage your money smartly.",
+  //   buttonText: "Website Link",
+  //   url: "https://qlc.az/",
+  // },
   // 12. srgroup (SR Construction)
   {
     id: 8,
@@ -136,28 +136,28 @@ const mockData = [
     buttonText: "Website Link",
     url: "https://srconstruction.az/",
   },
-  // 13. german hospital
-  {
-    id: 14,
-    imageHover: "/images/mockups/screencapture-germanhospital-az-team-2026-02-03-23_30_06.png",
-    image: "/images/mockups/screencapture-germanhospital-az-team-2026-02-03-23_30_06.png",
-    alt: "German Hospital Project",
-    title: "German Hospital",
-    description: "A personal finance app to manage your money smartly.",
-    buttonText: "Website Link",
-    url: "https://germanhospital.az/",
-  },
-  // 14. connect
-  {
-    id: 19,
-    imageHover: "/images/mockups/screencapture-connect-az-2026-02-03-23_31_05.png",
-    image: "/images/mockups/screencapture-connect-az-2026-02-03-23_31_05.png",
-    alt: "Connect Project",
-    title: "Connect",
-    description: "A personal finance app to manage your money smartly.",
-    buttonText: "Website Link",
-    url: "https://connect.az/",
-  },
+  // 13. german hospital - COMMENTED OUT
+  // {
+  //   id: 14,
+  //   imageHover: "/images/mockups/screencapture-germanhospital-az-team-2026-02-03-23_30_06.png",
+  //   image: "/images/mockups/screencapture-germanhospital-az-team-2026-02-03-23_30_06.png",
+  //   alt: "German Hospital Project",
+  //   title: "German Hospital",
+  //   description: "A personal finance app to manage your money smartly.",
+  //   buttonText: "Website Link",
+  //   url: "https://germanhospital.az/",
+  // },
+  // 14. connect - COMMENTED OUT
+  // {
+  //   id: 19,
+  //   imageHover: "/images/mockups/screencapture-connect-az-2026-02-03-23_31_05.png",
+  //   image: "/images/mockups/screencapture-connect-az-2026-02-03-23_31_05.png",
+  //   alt: "Connect Project",
+  //   title: "Connect",
+  //   description: "A personal finance app to manage your money smartly.",
+  //   buttonText: "Website Link",
+  //   url: "https://connect.az/",
+  // },
   // 15. lacheen
   {
     id: 9,

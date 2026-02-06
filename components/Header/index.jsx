@@ -60,7 +60,7 @@ function Header() {
               alt="Murad Alizada Logo"
               width={150}
               height={100}
-              className="h-10 md:h-12 w-auto object-contain transition-all duration-300 group-hover:scale-110 group-hover:-translate-y-1 group-active:scale-95 relative z-10"
+              className="h-10 md:h-12 w-auto object-contain transition-all duration-300 group-hover:scale-[1.15] group-hover:-translate-y-1 group-active:scale-95 relative z-10 opacity-90 scale-105"
               style={{
                 filter: 'drop-shadow(0 0 0 rgba(56, 189, 248, 0))',
                 transition: 'all 0.3s ease, filter 0.3s ease',
@@ -131,7 +131,7 @@ function Header() {
                 alt="Murad Alizada Logo"
                 width={150}
                 height={100}
-                className="h-10 w-auto object-contain transition-all duration-300 group-hover:scale-110 group-hover:-translate-y-1 group-active:scale-95 relative z-10"
+                className="h-10 w-auto object-contain transition-all duration-300 group-hover:scale-[1.15] group-hover:-translate-y-1 group-active:scale-95 relative z-10 opacity-90 scale-105"
                 style={{
                   filter: 'drop-shadow(0 0 0 rgba(56, 189, 248, 0))',
                   transition: 'all 0.3s ease, filter 0.3s ease',
